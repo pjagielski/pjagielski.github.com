@@ -1,0 +1,130 @@
+---
+layout: default
+title: Piotr Jagielski
+body_class: home
+description: Piotr Jagielski builds backend systems on the JVM, makes music with code, and works on games and tools for AI agents.
+---
+<section class="intro" aria-labelledby="intro-title">
+  <h1 id="intro-title" class="intro-name">Piotr<br>Jagielski</h1>
+  <div class="intro-text">
+    <p>I have spent twenty years building backend systems on the JVM, in Java, Kotlin and Clojure. On the side I make music with code, and lately games and tools for AI agents.</p>
+    <p>I spoke at KotlinConf 2023 and co-wrote <cite>Instant Spring Security Starter</cite>.</p>
+  </div>
+
+  <figure class="seq" aria-labelledby="seq-caption">
+    <div class="seq-grid" id="seq-grid"></div>
+    <figcaption class="seq-bar">
+      <button type="button" class="seq-play" id="seq-play" aria-pressed="false">
+        <svg viewBox="0 0 16 16" aria-hidden="true" class="icon-play"><path d="M4 2.5v11l9-5.5z"/></svg>
+        <svg viewBox="0 0 16 16" aria-hidden="true" class="icon-stop"><path d="M3.5 3.5h9v9h-9z"/></svg>
+        <span class="seq-play-label">Play</span>
+      </button>
+      <span id="seq-caption" class="seq-caption">Kick, snare and hats, synthesized in your browser. Click a pad to change the beat.</span>
+      <span class="seq-bpm"><span id="seq-bpm">112</span> bpm</span>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="block" id="projects" aria-labelledby="projects-title">
+  <h2 id="projects-title">What I'm building</h2>
+
+  <article class="project project-wide">
+    <a class="project-shot" href="https://github.com/pjagielski/groovebox-java">
+      <img src="/assets/img/projects/groovebox.png" width="1200" height="740" alt="The groovebox drum page: a sixteen-step grid on a dark screen, synth knobs and a row of amber pads" loading="lazy">
+    </a>
+    <div class="project-body">
+      <h3><a href="https://github.com/pjagielski/groovebox-java">groovebox-java</a></h3>
+      <p class="project-stack">Java 25, JavaFX, Java Sound. 2026.</p>
+      <p>A groovebox in plain Java: drums on sixteen pads, a supersaw synth with 303-style slides, a loop slicer and live performance effects. No samples are shipped and no native audio library is used. Java computes every sample and hands it to Java Sound.</p>
+      <p class="project-links">
+        <a href="https://github.com/pjagielski/groovebox-java/blob/main/docs/demo.mp4">Watch the demo</a>
+        <a href="https://pjagielski.github.io/groovebox-java/audio-guide.html">Read the audio guide</a>
+        <a href="https://github.com/pjagielski/groovebox-java/releases">Download</a>
+      </p>
+    </div>
+  </article>
+
+  <article class="project project-wide project-flip">
+    <a class="project-shot project-shot-dark" href="https://pjagielski.itch.io/lumenroot">
+      <img src="/assets/img/projects/lumenroot.jpg" width="1000" height="794" alt="Lumenroot cover: a small dark creature holding a glowing lantern leaps between stone ledges in a night forest" loading="lazy">
+    </a>
+    <div class="project-body">
+      <h3><a href="https://pjagielski.itch.io/lumenroot">Lumenroot</a></h3>
+      <p class="project-stack">Godot 4. 2026.</p>
+      <p>A short, hand-painted 2D platformer demo. Miro climbs down beneath the roots with a lantern that lights only a few steps ahead, wakes an old bell with fireflies, and answers the creatures that charge out of the dark with a thread of light. About fifteen minutes from start to end, in English and Polish.</p>
+      <p class="project-links">
+        <a href="https://pjagielski.itch.io/lumenroot">Play it in your browser</a>
+      </p>
+    </div>
+  </article>
+
+  <div class="project-pair">
+    <article class="project">
+      <h3><a href="https://tenderkit.pl/">tenderkit</a></h3>
+      <p class="project-stack">Python, SQLite, MCP. 2026.</p>
+      <p>Polish public procurement notices from BZP and TED, in your own tools. A Python library and CLI collect, filter and export notices and read their documents. A public, read-only MCP server lets an AI assistant search notices and awards with no install.</p>
+      <p class="project-links">
+        <a href="https://tenderkit.pl/">tenderkit.pl</a>
+        <a href="https://github.com/pjagielski/tenderkit">Source</a>
+      </p>
+    </article>
+
+    <article class="project">
+      <h3><a href="https://openrank.dev/">OpenRank</a></h3>
+      <p class="project-stack">AI coding benchmarks. 2026.</p>
+      <p>Helps developers pick AI coding models and tools. It ranks them by benchmark scores, developer reviews and price, and lets you vote in head-to-head model battles.</p>
+      <p class="project-links">
+        <a href="https://openrank.dev/">openrank.dev</a>
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="block" id="live-coding" aria-labelledby="live-title">
+  <h2 id="live-title">Making music with code</h2>
+  <div class="live">
+    <div class="live-lead">
+      <h3><a href="https://livecoding-recipes.github.io/">Live-coding Recipes</a></h3>
+      <p>My blog about programming music in Kotlin and Clojure. It has track remakes taken apart step by step, live coding sets, and a tutorial series on building a tracker from scratch.</p>
+      <ul class="live-posts">
+        <li><a href="https://livecoding-recipes.github.io/midi/kotlin/tracker/2022/08/01/implementing-a-midi-tracker-in-kotlin.html">Implementing a MIDI player in Kotlin from scratch</a> <span>2022</span></li>
+        <li><a href="https://livecoding-recipes.github.io/live-coding/remake/2021/04/24/recreating-still-dre-in-kotlin.html">Recreating “Still D.R.E.” in Kotlin</a> <span>2021</span></li>
+        <li><a href="https://livecoding-recipes.github.io/remake/2016/09/01/functional-coldplay-saws.html">Remaking the supersaw from “Sky Full of Stars”</a> <span>2016</span></li>
+        <li><a href="https://livecoding-recipes.github.io/remake/2016/04/03/recreating-da-funk.html">Recreating Daft Punk’s “Da Funk”</a> <span>2016</span></li>
+      </ul>
+    </div>
+    <ul class="live-repos">
+      <li>
+        <a href="https://github.com/pjagielski/punkt">punkt</a>
+        <p>A live coding music library and environment for Kotlin.</p>
+      </li>
+      <li>
+        <a href="https://github.com/pjagielski/kotlin-tracker">kotlin-tracker</a>
+        <p>A sound tracker in Kotlin, written from scratch alongside the blog series.</p>
+      </li>
+      <li>
+        <a href="https://github.com/pjagielski/disclojure">disclojure</a>
+        <p>A live coding environment in Clojure, built on Overtone and Leipzig.</p>
+      </li>
+      <li>
+        <a href="https://github.com/pjagielski/awesome-live-coding-music">awesome-live-coding-music</a>
+        <p>A curated list of live coding music frameworks, libraries and software.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="writing" aria-labelledby="writing-title">
+  <h2 id="writing-title">Writing</h2>
+  <p class="block-note">Posts from my old JVM blog, 2010 to 2015. Newer writing is on Live-coding Recipes.</p>
+  <ol class="writing">
+    {% for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y" }}</time>
+      <a href="{{ post.url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<script src="/assets/sequencer.js" defer></script>

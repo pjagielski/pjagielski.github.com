@@ -1,5 +1,14 @@
 ---
 layout: default
+body_class: post
 ---
-{% include JB/setup %}
-{% include themes/tom/page.html %}
+<article class="article">
+  {% if page.header or page.title %}
+  <header class="article-head">
+    <h1>{% if page.header %}{{ page.header }}{% else %}{{ page.title }}{% endif %}</h1>
+  </header>
+  {% endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

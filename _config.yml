@@ -2,16 +2,16 @@
 # For more see: https://github.com/mojombo/jekyll/wiki/Permalinks
 permalink: /:categories/:year/:month/:day/:title 
 
-exclude: [".rvmrc", ".rbenv-version", "README.md", "Rakefile", "changelog.md"]
-auto: true
-pygments: true
+exclude: [".rvmrc", ".rbenv-version", "README.md", "Rakefile", "changelog.md", "_plugins"]
 markdown: kramdown
+highlighter: rouge
 
 # Themes are encouraged to use these universal variables 
 # so be sure to set them if your theme uses them.
 #
-title : Full stack JVM development...
-tagline: notes from the jvm developer
+title : Piotr Jagielski
+tagline: JVM developer who makes music with code
+description: Piotr Jagielski builds backend systems on the JVM, makes music with code, and works on games and tools for AI agents.
 author :
   name : Piotr Jagielski
   email : pjagiels@gmail.com
@@ -27,7 +27,7 @@ author :
 # Else if you are pushing to username.github.com, replace with your username.
 # Finally if you are pushing to a GitHub project page, include the project name at the end.
 #
-production_url : http://pjagielski.pl
+production_url : https://pjagielski.github.io
 
 # All Jekyll-Bootstrap specific configurations are namespaced into this hash
 #
@@ -80,7 +80,7 @@ JB :
   # Set 'provider' to false to turn commenting off globally.
   #
   comments :
-    provider : disqus
+    provider : false
     disqus :
       short_name : pjagielski
    
@@ -89,7 +89,7 @@ JB :
   # Set 'provider' to false to turn analytics off globally.
   #        
   analytics :
-    provider : google 
+    provider : false
     google : 
         tracking_id : 'UA-37407489-1'
 
@@ -99,7 +99,7 @@ JB :
   # Set 'provider' to false to turn sharing off globally.
   #
   sharing :
-    provider : all
+    provider : false
     twitter :
       size :
       via :
