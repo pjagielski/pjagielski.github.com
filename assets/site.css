@@ -103,6 +103,10 @@ main,
 }
 
 .masthead nav a { color: var(--ink); text-decoration: none; }
+
+@media (max-width: 26rem) {
+  .masthead nav { column-gap: 0.8rem; font-stretch: 75%; }
+}
 .masthead nav a:hover { text-decoration: underline; }
 
 .home .masthead-name { visibility: hidden; }
