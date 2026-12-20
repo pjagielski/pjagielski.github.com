@@ -50,8 +50,8 @@ description: Piotr Jagielski builds backend systems on the JVM, makes music with
   </div>
 </section>
 
-<section class="block" id="hobby" aria-labelledby="hobby-title">
-  <h2 id="hobby-title">My hobby</h2>
+<section class="block" id="music" aria-labelledby="music-title">
+  <h2 id="music-title">Making music with code</h2>
   <p class="block-note">Outside work I make music with code: drum machines, synths and live coding. Here is a small drum machine to play with.</p>
   <figure class="seq" aria-labelledby="seq-caption">
     <div class="seq-grid" id="seq-grid"></div>
@@ -65,12 +65,8 @@ description: Piotr Jagielski builds backend systems on the JVM, makes music with
       <span class="seq-bpm"><span id="seq-bpm">112</span> bpm</span>
     </figcaption>
   </figure>
-</section>
 
-<section class="block" id="projects" aria-labelledby="projects-title">
-  <h2 id="projects-title">What I'm building</h2>
-
-  <article class="project project-wide">
+  <article class="project project-wide music-part">
     <a class="project-shot" href="https://github.com/pjagielski/groovebox-java">
       <img src="/assets/img/projects/groovebox.png" width="1200" height="740" alt="The groovebox drum page: a sixteen-step grid on a dark screen, synth knobs and a row of amber pads" loading="lazy">
     </a>
@@ -85,6 +81,41 @@ description: Piotr Jagielski builds backend systems on the JVM, makes music with
       </p>
     </div>
   </article>
+
+  <div class="live music-part">
+    <div class="live-lead">
+      <h3><a href="https://livecoding-recipes.github.io/">Live-coding Recipes</a></h3>
+      <p>My blog about programming music in Kotlin and Clojure. It has track remakes taken apart step by step, live coding sets, and a tutorial series on building a tracker from scratch.</p>
+      <ul class="live-posts">
+        <li><a href="https://livecoding-recipes.github.io/midi/kotlin/tracker/2022/08/01/implementing-a-midi-tracker-in-kotlin.html">Implementing a MIDI player in Kotlin from scratch</a> <span>2022</span></li>
+        <li><a href="https://livecoding-recipes.github.io/live-coding/remake/2021/04/24/recreating-still-dre-in-kotlin.html">Recreating “Still D.R.E.” in Kotlin</a> <span>2021</span></li>
+        <li><a href="https://livecoding-recipes.github.io/remake/2016/09/01/functional-coldplay-saws.html">Remaking the supersaw from “Sky Full of Stars”</a> <span>2016</span></li>
+        <li><a href="https://livecoding-recipes.github.io/remake/2016/04/03/recreating-da-funk.html">Recreating Daft Punk’s “Da Funk”</a> <span>2016</span></li>
+      </ul>
+    </div>
+    <ul class="live-repos">
+      <li>
+        <a href="https://github.com/pjagielski/punkt">punkt</a>
+        <p>A live coding music library and environment for Kotlin.</p>
+      </li>
+      <li>
+        <a href="https://github.com/pjagielski/kotlin-tracker">kotlin-tracker</a>
+        <p>A sound tracker in Kotlin, written from scratch alongside the blog series.</p>
+      </li>
+      <li>
+        <a href="https://github.com/pjagielski/disclojure">disclojure</a>
+        <p>A live coding environment in Clojure, built on Overtone and Leipzig.</p>
+      </li>
+      <li>
+        <a href="https://github.com/pjagielski/awesome-live-coding-music">awesome-live-coding-music</a>
+        <p>A curated list of live coding music frameworks, libraries and software.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="projects" aria-labelledby="projects-title">
+  <h2 id="projects-title">Other stuff I'm building</h2>
 
   <article class="project project-wide project-flip">
     <a class="project-shot project-shot-dark" href="https://pjagielski.itch.io/lumenroot">
@@ -119,40 +150,6 @@ description: Piotr Jagielski builds backend systems on the JVM, makes music with
         <a href="https://openrank.dev/">openrank.dev</a>
       </p>
     </article>
-  </div>
-</section>
-
-<section class="block" id="live-coding" aria-labelledby="live-title">
-  <h2 id="live-title">Making music with code</h2>
-  <div class="live">
-    <div class="live-lead">
-      <h3><a href="https://livecoding-recipes.github.io/">Live-coding Recipes</a></h3>
-      <p>My blog about programming music in Kotlin and Clojure. It has track remakes taken apart step by step, live coding sets, and a tutorial series on building a tracker from scratch.</p>
-      <ul class="live-posts">
-        <li><a href="https://livecoding-recipes.github.io/midi/kotlin/tracker/2022/08/01/implementing-a-midi-tracker-in-kotlin.html">Implementing a MIDI player in Kotlin from scratch</a> <span>2022</span></li>
-        <li><a href="https://livecoding-recipes.github.io/live-coding/remake/2021/04/24/recreating-still-dre-in-kotlin.html">Recreating “Still D.R.E.” in Kotlin</a> <span>2021</span></li>
-        <li><a href="https://livecoding-recipes.github.io/remake/2016/09/01/functional-coldplay-saws.html">Remaking the supersaw from “Sky Full of Stars”</a> <span>2016</span></li>
-        <li><a href="https://livecoding-recipes.github.io/remake/2016/04/03/recreating-da-funk.html">Recreating Daft Punk’s “Da Funk”</a> <span>2016</span></li>
-      </ul>
-    </div>
-    <ul class="live-repos">
-      <li>
-        <a href="https://github.com/pjagielski/punkt">punkt</a>
-        <p>A live coding music library and environment for Kotlin.</p>
-      </li>
-      <li>
-        <a href="https://github.com/pjagielski/kotlin-tracker">kotlin-tracker</a>
-        <p>A sound tracker in Kotlin, written from scratch alongside the blog series.</p>
-      </li>
-      <li>
-        <a href="https://github.com/pjagielski/disclojure">disclojure</a>
-        <p>A live coding environment in Clojure, built on Overtone and Leipzig.</p>
-      </li>
-      <li>
-        <a href="https://github.com/pjagielski/awesome-live-coding-music">awesome-live-coding-music</a>
-        <p>A curated list of live coding music frameworks, libraries and software.</p>
-      </li>
-    </ul>
   </div>
 </section>
 
