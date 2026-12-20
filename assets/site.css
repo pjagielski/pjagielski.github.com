@@ -145,7 +145,12 @@ main,
   letter-spacing: -0.02em;
 }
 
-.intro-text { max-width: var(--measure); font-size: 1.1875rem; }
+.intro-text { font-size: 1.1875rem; }
+
+/* On wide screens each sentence of the bio gets a line of its own. */
+@media (min-width: 60rem) {
+  .intro-text .line { display: block; }
+}
 .intro-text p { margin: 0 0 0.75rem; }
 .intro-text p:last-child { margin-bottom: 0; }
 
