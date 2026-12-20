@@ -8,7 +8,7 @@ description: Piotr Jagielski builds backend systems on the JVM, makes music with
   <h1 id="intro-title" class="intro-name">Piotr<br>Jagielski</h1>
   <div class="intro-text">
     <p>I have spent twenty years building backend systems on the JVM, in Java, Kotlin and Clojure. On the side I make music with code, and lately games and tools for AI agents.</p>
-    <p>I spoke at KotlinConf 2023 and co-wrote <cite>Instant Spring Security Starter</cite>.</p>
+    <p>At <a href="https://2023.kotlinconf.com/speakers/bbf7aedd-debc-4478-aa43-3490fd86a19b/">KotlinConf 2023</a> I showed <a href="https://www.youtube.com/watch?v=0DP-6zpusHo">how to build a MIDI player in Kotlin</a>. I co-wrote <cite>Instant Spring Security Starter</cite>.</p>
   </div>
 
   <figure class="seq" aria-labelledby="seq-caption">
@@ -87,6 +87,7 @@ description: Piotr Jagielski builds backend systems on the JVM, makes music with
       <h3><a href="https://livecoding-recipes.github.io/">Live-coding Recipes</a></h3>
       <p>My blog about programming music in Kotlin and Clojure. It has track remakes taken apart step by step, live coding sets, and a tutorial series on building a tracker from scratch.</p>
       <ul class="live-posts">
+        <li><a href="https://www.youtube.com/watch?v=0DP-6zpusHo">Implementing a MIDI player in Kotlin, my KotlinConf talk</a> <span>2023</span></li>
         <li><a href="https://livecoding-recipes.github.io/midi/kotlin/tracker/2022/08/01/implementing-a-midi-tracker-in-kotlin.html">Implementing a MIDI player in Kotlin from scratch</a> <span>2022</span></li>
         <li><a href="https://livecoding-recipes.github.io/live-coding/remake/2021/04/24/recreating-still-dre-in-kotlin.html">Recreating “Still D.R.E.” in Kotlin</a> <span>2021</span></li>
         <li><a href="https://livecoding-recipes.github.io/remake/2016/09/01/functional-coldplay-saws.html">Remaking the supersaw from “Sky Full of Stars”</a> <span>2016</span></li>
@@ -111,6 +112,29 @@ description: Piotr Jagielski builds backend systems on the JVM, makes music with
         <p>A curated list of live coding music frameworks, libraries and software.</p>
       </li>
     </ul>
+  </div>
+</section>
+
+<section class="block" id="touk" aria-labelledby="touk-title">
+  <h2 id="touk-title">Open source at TouK</h2>
+  <p class="block-note">Projects I built with my teams at TouK, a software house where I worked for sixteen years.</p>
+  <div class="project-pair">
+    <article class="project">
+      <h3><a href="https://github.com/TouK/krush">Krush</a></h3>
+      <p class="project-stack">Kotlin, Exposed. 2019.</p>
+      <p>A lightweight persistence layer for Kotlin with immutable data classes. A compile-time annotation processor reads JPA annotations on your domain model and generates the Exposed tables and mappings, so you write type-safe SQL with no proxies and no lazy loading. I started it and wrote most of it.</p>
+      <p class="project-links">
+        <a href="https://github.com/TouK/krush">Source</a>
+      </p>
+    </article>
+    <article class="project">
+      <h3><a href="https://github.com/TouK/sputnik">Sputnik</a></h3>
+      <p class="project-stack">Java. 2014.</p>
+      <p>Static code review for Gerrit and Stash. It runs Checkstyle, PMD, SpotBugs, Detekt and other analysers only on the files a patch set touches, and posts what they find as review comments. I was one of its two main contributors.</p>
+      <p class="project-links">
+        <a href="https://github.com/TouK/sputnik">Source</a>
+      </p>
+    </article>
   </div>
 </section>
 

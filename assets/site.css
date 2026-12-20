@@ -308,6 +308,9 @@ h3 a:hover { text-decoration: underline; }
   border-top: 1px solid var(--rule);
 }
 
+/* Right under a section note the pair needs no rule of its own. */
+.block-note + .project-pair { padding-top: 0; border-top: 0; }
+
 @media (max-width: 52rem) {
   .project-wide,
   .project-flip,
