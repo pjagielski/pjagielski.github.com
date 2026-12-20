@@ -322,6 +322,7 @@ h3 a:hover { text-decoration: underline; }
 
 /* Making music: the drum machine, then groovebox-java, then the live coding work. */
 
+#music .block-note { max-width: none; }
 .music-part { margin-top: clamp(3.5rem, 8vw, 5.5rem); }
 .project-wide.music-part { margin-bottom: 0; }
 .live.music-part { padding-top: 2.5rem; border-top: 1px solid var(--rule); }
