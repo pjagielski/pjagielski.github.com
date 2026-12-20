@@ -147,14 +147,12 @@ main,
 
 .intro-text { max-width: var(--measure); font-size: 1.1875rem; }
 .intro-text p { margin: 0 0 0.75rem; }
-.intro-text p:last-child { margin-bottom: 0.4rem; color: var(--mute); }
-.intro-text cite { font-style: italic; }
+.intro-text p:last-child { margin-bottom: 0; }
 
 /* Sequencer */
 
 .seq {
-  grid-column: 1 / -1;
-  margin: clamp(2rem, 5vw, 3.5rem) 0 0;
+  margin: clamp(4.5rem, 10vw, 8rem) 0 0;
   padding: clamp(1rem, 2.5vw, 1.75rem);
   background: var(--panel-deep);
   border-radius: 1.25rem;
@@ -308,13 +306,17 @@ h3 a:hover { text-decoration: underline; }
   border-top: 1px solid var(--rule);
 }
 
-/* Right under a section note the pair needs no rule of its own. */
-.block-note + .project-pair { padding-top: 0; border-top: 0; }
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+}
 
 @media (max-width: 52rem) {
   .project-wide,
   .project-flip,
-  .project-pair { grid-template-columns: minmax(0, 1fr); }
+  .project-pair,
+  .project-grid { grid-template-columns: minmax(0, 1fr); }
   .project-flip .project-shot { order: 0; }
 }
 
